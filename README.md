@@ -46,16 +46,7 @@ Desarrollo de Software (Python / Django / JS) • Infraestructura TI • Ciberse
 | **Generador de Google Dorks** | Aplicación web para automatizar búsquedas avanzadas de reconocimiento pasivo con validación mediante expresiones regulares. | `Django` `PostgreSQL` `Bootstrap` `Regex` | [Ver Repos](https://github.com/Che-0?tab=repositories) |
 | **Monitor IoT & OLED CLI** | Sistema de monitoreo de nivel de agua con ESP32, alertas push vía `ntfy` y utilidad CLI en Python para convertir imágenes a arrays de bytes (SH1106). | `Python` `MicroPython` `ESP32` `IoT` | [Ver Repos](https://github.com/Che-0?tab=repositories) |
 
----
 
-### Actividad en GitHub
-
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Che-0&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Estadísticas de GitHub de Che-0" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Che-0&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Lenguajes más usados por Che-0" />
-</div>
-
----
 
 <div align="center">
   <sub>Construido con enfoque en código limpio, seguridad y aprendizaje continuo.</sub>
