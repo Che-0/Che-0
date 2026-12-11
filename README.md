@@ -35,16 +35,15 @@ Desarrollo de Software (Python / Django / JS) • Infraestructura TI • Ciberse
 </div>
 
 ---
-
 ### Proyectos Destacados
 
-| Proyecto | Descripción | Stack Principal | Enlace |
+| Proyecto | Descripción | Stack Principal | Enlaces |
 | :--- | :--- | :--- | :--- |
-| **BBVA Nexus** | Aplicación web bancaria full-stack con autenticación OTP vía APIs de correo (Resend/Brevo), pruebas de endpoints y pruebas de carga. | `Django` `PostgreSQL` `Postman` `k6` | [Ver Repo](https://github.com/Che-0/bbva-nexus) |
-| **IP CLEANER** | Herramienta web 100% client-side para extraer y filtrar direcciones IPv4 de archivos de logs con consultas rápidas de OSINT. | `JavaScript` `HTML5` `CSS3` `OSINT` | [Demo en vivo](https://che-0.github.io/IPCLEANE/) |
-| **tiendaTest** | Sistema CRUD desplegado en la nube con almacenamiento multimedia en Cloudinary, generación de reportes y scripts de inicialización. | `Python` `Django` `Cloudinary` `Render` | [Ver Repo](https://github.com/Che-0/tiendaTest) |
-| **Generador de Google Dorks** | Aplicación web para automatizar búsquedas avanzadas de reconocimiento pasivo con validación mediante expresiones regulares. | `Django` `PostgreSQL` `Bootstrap` `Regex` | [Ver Repos](https://github.com/Che-0?tab=repositories) |
-| **Monitor IoT & OLED CLI** | Sistema de monitoreo de nivel de agua con ESP32, alertas push vía `ntfy` y utilidad CLI en Python para convertir imágenes a arrays de bytes (SH1106). | `Python` `MicroPython` `ESP32` `IoT` | [Ver Repos](https://github.com/Che-0?tab=repositories) |
+| **BBVA Nexus** | Plataforma Fintech B2B de tesorería corporativa y control de viáticos con autenticación OTP vía APIs de correo, pruebas en Postman y carga con k6. | `Django` `PostgreSQL` `Render` `k6` | [Demo](https://nexus.che-0.dev) • [Repo](https://github.com/Che-0/bbva-nexus) |
+| **DorkLab** | Plataforma web estática de OSINT pasivo con 300 Google Dorks en 20 categorías, sustitución dinámica de objetivos y glosario interactivo (100% local). | `JavaScript` `HTML5` `CSS3` `OSINT` | [Demo](https://che-0.dev/DorkLab/) • [Repo](https://github.com/Che-0/DorkLab) |
+| **Transporte Público** | Sistema web de monitoreo y telemetría en tiempo real para unidades de transporte público con mapas interactivos (Esri). | `Python` `Django` `Esri` `Render` | [Demo](https://transportepublico-mc12.onrender.com/) • [Repo](https://github.com/Che-0/TransportePublico) |
+| **BesTools** | Directorio web curado de herramientas y recursos digitales organizados por categoría para productividad, desarrollo y tecnología. | `HTML5` `CSS3` `JavaScript` | [Demo](https://che-0.dev/BesTools/) • [Repo](https://github.com/Che-0/BesTools) |
+| **ESP32-U-Tinaco & OLED CLI** | Sistema IoT de monitoreo de nivel de agua con alertas push (`ntfy`) y herramienta CLI en Python para convertir imágenes a arrays de bytes (SH1106). | `Python` `MicroPython` `ESP32` `IoT` | [Tinaco](https://github.com/Che-0/ESP32-U-Tinaco) • [OLED](https://github.com/Che-0/Display-128-64-ESP-32) |
 
 
 
